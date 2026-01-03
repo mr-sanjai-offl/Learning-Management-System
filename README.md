@@ -5,7 +5,6 @@ The **Learning Management System (LMS)** is a web-based application designed to 
 
 This system was built to **track student learning during a semester leave**, ensuring structured progress, accountability, and measurable learning outcomes through enforced learning rules.
 
----
 
 ## 👥 User Roles
 
@@ -25,7 +24,6 @@ This system was built to **track student learning during a semester leave**, ens
 - Progress through content sequentially
 - Test and validate learned skills through assessments
 
----
 
 ## 🔐 Learning Integrity Enforcement
 To ensure genuine engagement and academic discipline, the system enforces:
@@ -37,7 +35,6 @@ To ensure genuine engagement and academic discipline, the system enforces:
 
 Students cannot proceed unless all required conditions are met.
 
----
 
 ## 🏫 Real-World Use Case
 This LMS was **used in a real classroom setting** to:
@@ -46,7 +43,6 @@ This LMS was **used in a real classroom setting** to:
 - Ensure continuous learning without in-person supervision
 - Assess skill development using quizzes and reflections
 
----
 
 ## 🚀 Key Features
 - Role-based access control (Admin & Student)
@@ -56,7 +52,6 @@ This LMS was **used in a real classroom setting** to:
 - Assessment-based learning validation
 - Analytics dashboard
 
----
 
 ## 🛠️ Tech Stack
 - **Frontend**: React, TypeScript
@@ -65,7 +60,6 @@ This LMS was **used in a real classroom setting** to:
 - **Backend / Auth / Database**: Supabase
 - **Deployment**: Lovable
 
----
 
 ## ⚙️ Installation & Setup
 
@@ -75,7 +69,6 @@ Ensure the following are installed:
 - **npm**
 - **Git**
 
----
 
 ### 1️⃣ Clone the Repository
 ```bash
