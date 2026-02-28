@@ -72,5 +72,5 @@ Ensure the following are installed:
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone <YOUR_GIT_REPOSITORY_URL>
-cd <YOUR_PROJECT_NAME>
+git clone https://github.com/mr-sanjai-offl/Learning-Management-System.git
+cd Learning-Management-System.git
